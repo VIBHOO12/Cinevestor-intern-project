@@ -1,0 +1,526 @@
+:root {
+  --bg: #0f0b1f;
+  --card: #1c1635;
+  --text: #fff;
+  --accent1: #ff3cac;
+  --accent2: #2b86c5;
+  --accent-purple: #a733ff;
+  --accent-pink: #d946ef;
+  --shadow-dark: rgba(0, 0, 0, 0.5);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Hero Section */
+.pp-hero-section {
+  position: relative;
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+.pp-hero-overlay {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(26, 21, 50, 0.9), rgba(26, 21, 50, 0.1));
+  display: flex;
+  align-items: flex-end;
+}
+.pp-hero-info {
+  padding: 2rem;
+  max-width: 700px;
+}
+.pp-hero-info h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--accent1);
+}
+.pp-stage {
+  background: var(--accent-purple);
+  padding: 0.3rem 0.8rem;
+  border-radius: 0.5rem;
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+.pp-genres {
+  font-size: 1rem;
+  color: #ccc;
+  margin-bottom: 1rem;
+}
+.pp-btn.primary {
+  margin-top: 1rem;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  padding: 0.7rem 1.5rem;
+  border-radius: 1rem;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.pp-btn.primary:hover {
+  transform: scale(1.05);
+}
+
+/* Funding Progress */
+.pp-funding-bar {
+  background: #333;
+  border-radius: 1rem;
+  height: 1rem;
+  margin: 1rem 0;
+  overflow: hidden;
+}
+.pp-progress {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  transition: width 0.5s;
+}
+.pp-funding-text {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* Gallery Section */
+.pp-gallery-section {
+  margin: 2rem auto;
+  max-width: 1000px;
+  padding: 0 1rem;
+}
+.pp-gallery-section h2 {
+  text-align: center;
+  color: var(--accent1);
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+.pp-gallery-grid {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.pp-gallery-card {
+  position: relative;
+  flex: 1 1 45%;
+  cursor: pointer;
+  overflow: hidden;
+  border-radius: 1rem;
+  max-height: 250px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.pp-gallery-card img {
+  width: 100%;
+  height: 100%;
+  /* object-fit: cover; */
+  background-size: cover;
+  transition: transform 0.3s ease;
+}
+.pp-gallery-card:hover img {
+  transform: scale(1.05);
+}
+.pp-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1rem;
+  font-weight: bold;
+}
+
+/* Lightbox Modal */
+.pp-lightbox {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 1rem;
+}
+.pp-lightbox-img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 1rem;
+  box-shadow: 0 4px 15px var(--shadow-dark);
+}
+.pp-lightbox-close,
+.pp-lightbox-prev,
+.pp-lightbox-next {
+  position: absolute;
+  color: #fff;
+  font-size: 3rem;
+  cursor: pointer;
+  user-select: none;
+}
+.pp-lightbox-close {
+  top: 1.5rem;
+  right: 2rem;
+  font-weight: bold;
+}
+.pp-lightbox-prev {
+  top: 50%;
+  left: 2rem;
+  transform: translateY(-50%);
+}
+.pp-lightbox-next {
+  top: 50%;
+  right: 2rem;
+  transform: translateY(-50%);
+}
+
+/* Tabs Section */
+.pp-tabs-section {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+.pp-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  justify-content: center;
+}
+.pp-tab-btn {
+  padding: 0.5rem 1rem;
+  background: var(--card);
+  border: none;
+  border-radius: 0.5rem;
+  color: var(--text);
+  cursor: pointer;
+  transition: 0.3s;
+}
+.pp-tab-btn.active,
+.pp-tab-btn:hover {
+  background: var(--accent-purple);
+  color: #fff;
+}
+.pp-tab-content {
+  background: var(--card);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  line-height: 1.6;
+}
+
+/* Team Section */
+
+/* Horizontal scroll for team section */
+.pp-team-scroll-container {
+  overflow-x: auto;
+  padding: 1rem 0;
+  margin-top: 2rem;
+  scroll-behavior: smooth;
+}
+
+.pp-team-scroll {
+  display: flex;
+  gap: 1rem;
+  /* Ensure only 2–3 cards fit in viewport */
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.pp-team-card {
+  min-width: 400px; /* Adjust to show 2–3 cards in your viewport width */
+  flex: 0 0 auto; /* Prevent shrinking */
+  background: var(--card);
+  border-radius: 1rem;
+  padding: 1.2rem;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pp-team-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+}
+
+.pp-team-photo-wrapper {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 0.8rem;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 3px solid var(--accent1);
+  flex-shrink: 0;
+}
+
+.pp-team-photo-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.pp-team-card:hover img {
+  transform: scale(1.1);
+}
+
+.pp-team-info h4 {
+  font-size: 1.1rem;
+  color: var(--accent-purple);
+  margin: 0.3rem 0;
+}
+
+.pp-team-role {
+  font-size: 0.9rem;
+  color: var(--accent-pink);
+  font-weight: bold;
+}
+
+.pp-team-bio {
+  font-size: 0.85rem;
+  color: #ccc;
+  margin-top: 0.5rem;
+}
+
+/* Optional: hide scrollbar but keep scrollable */
+.pp-team-scroll-container::-webkit-scrollbar {
+  height: 6px;
+}
+.pp-team-scroll-container::-webkit-scrollbar-thumb {
+  background: var(--accent1);
+  border-radius: 3px;
+}
+.pp-team-scroll-container::-webkit-scrollbar-track {
+  background: #1c1635;
+  border-radius: 3px;
+}
+
+/* .pp-team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.pp-team-card {
+  background: var(--card);
+  border-radius: 1rem;
+  padding: 1.2rem;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 15px var(--shadow-dark);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.pp-team-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+}
+.pp-team-photo-wrapper {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 0.8rem;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 3px solid var(--accent1);
+}
+.pp-team-photo-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+.pp-team-card:hover img {
+  transform: scale(1.1);
+}
+.pp-team-info h4 {
+  font-size: 1.1rem;
+  color: var(--accent-purple);
+  margin: 0.3rem 0;
+}
+.pp-team-role {
+  font-size: 0.9rem;
+  color: var(--accent-pink);
+  font-weight: bold;
+}
+.pp-team-bio {
+  font-size: 0.85rem;
+  color: #ccc;
+  margin-top: 0.5rem;
+} */
+
+/* Video Section */
+.pp-video-wrapper iframe,
+.pp-video-wrapper video {
+  width: 100%;
+  height: 450px;
+  border-radius: 1rem;
+  box-shadow: 0 4px 15px var(--shadow-dark);
+}
+
+/* Loading/Error */
+.pp-loading,
+.pp-error {
+  text-align: center;
+  padding: 4rem;
+  font-size: 1.5rem;
+  color: var(--accent1);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+  .pp-hero-info h1 {
+    font-size: 2rem;
+  }
+  .pp-team-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+}
+.pp-bottom-cta {
+  text-align: center;
+  margin: 3rem 0;
+}
+
+.pp-bottom-cta .pp-btn.primary {
+  padding: 0.8rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 1.2rem;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.pp-bottom-cta .pp-btn.primary:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  /* .pp-hero-section {
+    height: 350px;
+  } */
+  .pp-video-wrapper iframe,
+  .pp-video-wrapper video {
+    height: 300px;
+  }
+  .pp-gallery-card {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .pp-hero-info h1 {
+    font-size: 1.5rem;
+  }
+  .pp-btn.primary {
+    padding: 0.5rem 1rem;
+  }
+  .pp-lightbox-close,
+  .pp-lightbox-prev,
+  .pp-lightbox-next {
+    font-size: 2rem;
+  }
+}
+/* ============================
+   SOCIAL SHARE SECTION
+============================ */
+/* ================================
+   SHARE SECTION (ICON STYLE MATCH)
+================================ */
+
+.pp-share-section {
+  padding: 40px 20px;
+  text-align: center;
+  background: transparent;
+}
+
+.pp-share-section h3 {
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+/* Icon Container */
+.pp-share-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* Square Icon Button */
+.pp-share-btn {
+  width: 46px;
+  height: 46px;
+  background: #ffffff;
+  border: none;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+/* Icon */
+.pp-share-btn i {
+  font-size: 20px;
+  color: #000000;
+}
+
+/* Hover Effect */
+.pp-share-btn:hover {
+  transform: translateY(-3px);
+  background: #f1f1f1;
+}
+
+/* Active Click */
+.pp-share-btn:active {
+  transform: scale(0.95);
+}
+
+/* Copy Tooltip */
+.copy-tooltip {
+  position: absolute;
+  bottom: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #000;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+/* Mobile Friendly */
+@media (max-width: 480px) {
+  .pp-share-btn {
+    width: 42px;
+    height: 42px;
+  }
+
+  .pp-share-btn i {
+    font-size: 18px;
+  }
+}
+

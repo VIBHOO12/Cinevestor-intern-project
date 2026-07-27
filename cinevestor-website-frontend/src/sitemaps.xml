@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+  xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+>
+
+  <!-- ========================= -->
+  <!-- CORE STATIC PAGES -->
+  <!-- ========================= -->
+  <url>
+    <loc>https://cinevestor.in/</loc>
+    <priority>1.0</priority>
+    <changefreq>daily</changefreq>
+  </url>
+
+  <url>
+    <loc>https://cinevestor.in/explore</loc>
+    <priority>0.9</priority>
+    <changefreq>daily</changefreq>
+  </url>
+
+  <url>
+    <loc>https://cinevestor.in/updates</loc>
+    <priority>0.9</priority>
+    <changefreq>daily</changefreq>
+  </url>
+
+  <url>
+    <loc>https://cinevestor.in/about</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <url>
+    <loc>https://cinevestor.in/contact</loc>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+
+  <!-- ========================= -->
+  <!-- PROJECT PAGES (AUTO) -->
+  <!-- ========================= -->
+  <!-- Example project entry -->
+  <url>
+    <loc>https://cinevestor.in/project/123/come-in-cdk</loc>
+    <priority>0.95</priority>
+    <changefreq>weekly</changefreq>
+    <image:image>
+      <image:loc>https://cinevestor.in/uploads/projects/cdk-poster.jpg</image:loc>
+    </image:image>
+  </url>
+
+  <!-- ========================= -->
+  <!-- BLOG / UPDATE PAGES -->
+  <!-- ========================= -->
+  <!-- Example blog entry -->
+  <url>
+    <loc>https://cinevestor.in/blog/id/45</loc>
+    <priority>0.85</priority>
+    <changefreq>monthly</changefreq>
+    <news:news>
+      <news:publication>
+        <news:name>Cinevestor Updates</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2025-01-12</news:publication_date>
+      <news:title>How Cinevestor Is Changing Film Funding in India</news:title>
+    </news:news>
+  </url>
+
+</urlset>

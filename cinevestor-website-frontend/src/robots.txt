@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+
+# Block internal / non-SEO paths
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /login
+Disallow: /register
+Disallow: /contributor
+Disallow: /api/
+
+# Allow important public routes
+Allow: /project/
+Allow: /blog/
+Allow: /updates
+Allow: /explore
+Allow: /about
+Allow: /contact
+
+# Crawl-delay (optional, safe)
+Crawl-delay: 5
+
+# Sitemap location
+Sitemap: https://cinevestor.in/sitemap.xml

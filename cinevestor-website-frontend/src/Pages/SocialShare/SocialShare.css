@@ -1,0 +1,99 @@
+/* ======================================= */
+/* Social Share Component Styles - ATTRACTIVE UPDATE */
+/* ======================================= */
+:root {
+    /* Primary Colors */
+    --color-primary: #1d3557;     /* Dark Blue (Main Background/Heading) */
+    --color-secondary: #457b9d;   /* Medium Blue (Accent background/Boxes) */
+    --color-accent: #e63946;      /* Vibrant Red (Highlight/Action buttons) */
+    
+    /* Neutral Colors */
+    --color-text-dark: #212529;   /* Heading/Bold Text */
+    --color-text-medium: #495057; /* Body Text */
+    --color-bg-light: #f8f9fa;    /* Lightest Background */
+    --color-white: #ffffff;
+    
+    /* Utility Colors */
+    --color-border: #dee2e6;      /* Light Gray Border */
+    --color-box-shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* Agar aapke paas global button style hai, use bhi update karein */
+/* .button.primary {
+    background-color: var(--color-accent);
+    color: var(--color-white);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+.button.primary:hover {
+    background-color: #c9303d; 
+} */
+.social-s/* ======================================= */
+/* Social Share Component Styles - ROOT VARIABLES USED */
+/* ======================================= */
+
+.social-share-container {
+    /* Compact and modern card look */
+    padding: 15px 25px;
+    background-color: var(--color-white); 
+    border-radius: 12px;
+    box-shadow: 0 4px 15px var(--color-box-shadow);
+    text-align: center;
+    max-width: 450px; 
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+}
+
+.social-share-container h4 {
+    font-size: 1.1rem;
+    color: var(--color-text-dark);
+    margin: 0;
+    font-weight: 600;
+}
+
+.share-icons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.share-icon-link {
+    /* Icon size ko chhota kiya gaya hai */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px; /* Smaller circle */
+    height: 35px; /* Smaller circle */
+    border-radius: 50%;
+    color: var(--color-white);
+    font-size: 0.9rem; /* Smaller icon font size */
+    text-decoration: none;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    /* Animation: scale aur thoda rotation */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.share-icon-link:hover {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+    .social-share-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .social-share-container h4 {
+        margin-bottom: 10px;
+    }
+    .share-icons {
+        justify-content: flex-start;
+        width: 100%;
+    }
+}

@@ -1,0 +1,122 @@
+:root {
+  --bg-color: #1a1532;
+  --card-color: #211c3b;
+  --text-color: #ffffff;
+  --light-text-color: #b0a7d4;
+  --accent-pink: #d946ef;
+  --accent-purple: #7f00ff;
+  --gradient-1: linear-gradient(90deg, #ff3cac, #2b86c5);
+  --gradient-2: linear-gradient(135deg, #a733ff, #ff23a6);
+  --border-gradient: linear-gradient(to right, #a733ff, #ff23a6);
+}
+
+/* body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+} */
+
+/* .tiers-container-ct {
+  padding: 60px 20px;
+  text-align: center;
+  max-width: 1200px;
+  margin: auto;
+} */
+
+.tiers-title-ct {
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: var(--gradient-1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+}
+
+.tiers-subtitle-ct {
+  color: var(--light-text-color);
+  font-size: 1rem;
+  margin-bottom: 40px;
+}
+
+.tiers-grid-ct {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 30px;
+}
+
+.tier-card-ct {
+  background: var(--card-color);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+}
+
+.tier-card-ct::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  padding: 2px;
+  background: var(--border-gradient);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.tier-card-ct:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 30px rgba(127, 0, 255, 0.3);
+}
+
+.tier-header-ct {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.tier-icon-ct {
+  font-size: 2rem;
+  background: var(--gradient-2);
+  -webkit-background-clip: text;
+  /* -webkit-text-fill-color: transparent; */
+}
+
+.tier-details-ct p {
+  color: var(--light-text-color);
+  font-size: 0.95rem;
+  margin: 5px 0;
+}
+
+.tier-benefits-ct {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+  color: var(--text-color);
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.tier-benefits-ct li {
+  margin: 6px 0;
+}
+
+.note-box {
+  margin-top: 50px;
+  padding: 15px;
+  border-radius: 12px;
+  background: var(--card-color);
+  color: var(--light-text-color);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.9rem;
+  text-align: left;
+  line-height: 1.5;
+}

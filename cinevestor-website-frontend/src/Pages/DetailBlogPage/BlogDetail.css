@@ -1,0 +1,196 @@
+/* =========================================
+   1. HERO & CONTENT
+   ========================================= */
+.blog-hero-section {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+}
+
+.blog-hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(55%);
+}
+
+.blog-hero-overlay {
+  position: absolute;
+  bottom: 50px;
+  left: 50px;
+  color: white;
+  max-width: 750px;
+  z-index: 2;
+}
+
+.blog-hero-overlay h1 {
+  font-size: 3.2rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1.2;
+}
+
+.blog-date {
+  opacity: 0.9;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.blog-details-container {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 25px;
+}
+
+.blog-excerpt {
+  font-size: 1.5rem;
+  margin: 20px 0 25px;
+  color: #f5c97a;
+  line-height: 1.7;
+  font-weight: 500;
+}
+
+.blog-content {
+  font-size: 1.2rem;
+  line-height: 1.9;
+  color: #bdf9f8;
+  margin-top: 20px;
+}
+
+.blog-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin: 25px 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* =========================================
+   2. SHARE SECTION
+   ========================================= */
+.share-section {
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+/* Share title */
+.share-section h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 22px;
+  letter-spacing: 0.3px;
+  color: #f5c97a;
+}
+
+/* Icon row */
+.share-buttons {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  margin: 20px 0;
+}
+
+/* =========================================
+   3. SHARE ICON BUTTONS (FIXED)
+   ========================================= */
+.share-btn {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  font-size: 1.6rem;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Brand colors */
+.share-btn.fb { background: #1877f2; }
+.share-btn.wa { background: #25d366; }
+.share-btn.tw { background: #000000; }
+.share-btn.li { background: #0077b5; }
+.share-btn.copy { background: #555555; }
+
+/* Hover */
+.share-btn:hover {
+  transform: scale(1.2) translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* =========================================
+   4. MODAL
+   ========================================= */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.share-modal {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 450px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+.share-modal h3 {
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-align: center;
+  color: #333;
+}
+
+/* =========================================
+   5. UTILITIES
+   ========================================= */
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #1e88e5;
+  font-size: 1.1rem;
+}
+
+.back-btn:hover {
+  color: #0d47a1;
+  text-decoration: underline;
+}
+
+/* =========================================
+   6. MOBILE FIXES
+   ========================================= */
+@media (max-width: 768px) {
+  .blog-hero-section { height: 350px; }
+  .blog-hero-overlay { left: 20px; bottom: 20px; }
+  .blog-hero-overlay h1 { font-size: 2rem; }
+  .blog-details-container { padding: 15px; margin: 30px auto; }
+
+  .share-buttons {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .share-btn {
+    width: 52px;
+    height: 52px;
+    font-size: 1.4rem;
+  }
+}

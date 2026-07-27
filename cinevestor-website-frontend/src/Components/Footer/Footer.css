@@ -1,0 +1,226 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css");
+
+:root {
+  --bg-color: #1a1532;
+  --card-color: #211c3b;
+  --text-color: #ffffff;
+  --light-text-color: #b0a7d4;
+  --gradient-1: linear-gradient(90deg, #784BA0, #2B86C5);
+}
+
+/* Base Layout */
+.main-footer {
+  background-color: var(--card-color);
+  padding: 80px 0 30px;
+  color: var(--light-text-color);
+}
+
+.container {
+  width: 90%;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 2fr;
+  gap: 40px;
+  margin-bottom: 50px;
+  align-items: flex-start;
+}
+
+/* Logo & Basic Info */
+.logo-icon {
+  width: 150px;
+  height: auto;
+}
+
+.dpiit-logo {
+  height: 60px;
+  background-color: white;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.mt-1 { margin-top: 10px; }
+.mt-2 { margin-top: 20px; }
+.mt-3 { margin-top: 30px; }
+
+/* Footer Columns */
+.footer-column h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-bottom: 20px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  color: var(--light-text-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: var(--text-color);
+}
+
+/* ======================================
+   FOOTER SOCIAL ICONS – WHITE SQUARE FIX
+====================================== */
+
+.social-icons {
+  display: flex;
+  gap: 14px;
+}
+
+/* FORCE white square */
+.social-icon {
+  width: 44px;
+  height: 44px;
+
+  background: #ffffff !important;
+  border-radius: 6px !important;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+  box-shadow: none !important;
+  background-image: none !important;
+
+  transition: all 0.25s ease;
+}
+
+/* Black icons */
+.social-icon i {
+  font-size: 20px;
+  color: #000000 !important;
+}
+
+/* Hover animation */
+.social-icon:hover {
+  background: #f2f2f2 !important;
+  transform: translateY(-3px);
+}
+
+/* Click */
+.social-icon:active {
+  transform: scale(0.95);
+}
+
+/* Kill gradient pseudo-elements if any */
+.social-icon::before,
+.social-icon::after {
+  content: none !important;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .social-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .social-icon i {
+    font-size: 18px;
+  }
+}
+
+
+
+/* Feedback Button */
+.feedback {
+  background: var(--gradient-1);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.feedback:hover {
+  transform: scale(1.05);
+}
+
+/* Contact Info */
+.contact-us-info {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--light-text-color);
+}
+
+.contact-us-info strong {
+  color: var(--text-color);
+}
+
+.contact-us-info a {
+  text-decoration: underline;
+}
+
+/* Disclaimer */
+.disclaimer {
+  font-size: 12.5px;
+  opacity: 0.85;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+  font-size: 14px;
+}
+
+.footer-bottom-links a {
+  margin-left: 20px;
+  color: var(--light-text-color);
+  text-decoration: none;
+}
+
+.footer-bottom-links a:hover {
+  color: var(--text-color);
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .footer-columns {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-columns {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .footer-bottom-links a {
+    margin: 0 10px;
+  }
+}

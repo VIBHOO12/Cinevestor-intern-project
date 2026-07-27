@@ -1,0 +1,12 @@
+@"
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+receipts/
+"@ | Set-Content ".\cinevestor-website-backend\.gitignore"
+Lib/
+Scripts/
+Include/
+pyvenv.cfg

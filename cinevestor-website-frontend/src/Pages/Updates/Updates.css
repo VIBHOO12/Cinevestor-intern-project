@@ -1,0 +1,350 @@
+/* ============================================
+   🌌 Global Styles & Typography
+============================================ */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #0b091f;
+  color: #c9c9c9;
+  overflow-x: hidden;
+}
+
+.updates-page {
+  background-color: #0b091f;
+  min-height: 100vh;
+  padding-top: 80px; /* ✅ Prevent hero title cutoff under header */
+}
+
+/* ============================================
+   🚀 Hero Section
+============================================ */
+.updates-hero {
+  text-align: center;
+  padding: 5rem 1rem 4rem;
+  background-image: linear-gradient(to bottom, #0b091f, #1b124a);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.updates-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #ff3cac, #2b86c5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.updates-hero p {
+  font-size: 1.2rem;
+  color: #d0d0d0;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* ============================================
+   📰 Main Update Section
+============================================ */
+.main-update-container {
+  padding: 3rem 5%;
+}
+
+.main-update-card {
+  display: flex;
+  background-color: #110f30;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.main-update-image {
+  flex: 1;
+  min-height: 350px;
+}
+
+.main-update-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.main-update-details {
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.update-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #8c8c8c;
+  margin-bottom: 1rem;
+}
+
+.update-label {
+  background-color: #6a0dad;
+  color: #fff;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.main-update-details h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.main-update-details p {
+  line-height: 1.7;
+  color: #c9c9c9;
+  flex-grow: 1;
+}
+
+.read-more {
+  color: #ff3cac;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+  margin-top: 1rem;
+}
+
+.read-more:hover {
+  color: #fff;
+}
+
+.tags {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.tag {
+  background-color: #2a2a4b;
+  color: #c9c9c9;
+  padding: 0.3rem 0.8rem;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+}
+
+/* ============================================
+   🧾 Articles Grid Section
+============================================ */
+.articles-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 3rem 5%;
+}
+
+.article-card {
+  background-color: #110f30;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease;
+}
+
+.article-card:hover {
+  transform: translateY(-5px);
+}
+
+.article-image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.article-details {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.article-details h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 0.6rem;
+}
+
+.article-details p {
+  line-height: 1.5;
+  color: #c9c9c9;
+  font-size: 0.95rem;
+  flex-grow: 1;
+  margin-bottom: 1rem;
+}
+
+.article-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #8c8c8c;
+  margin-bottom: 0.8rem;
+}
+
+.article-date {
+  color: #aaa;
+}
+
+/* ============================================
+   🦶 Footer Section
+============================================ */
+.footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #080718;
+  color: #999;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
+
+/* ============================================
+   📱 Responsive Design
+============================================ */
+
+/* Tablet View */
+@media (max-width: 992px) {
+  .updates-hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .main-update-card {
+    flex-direction: column;
+  }
+
+  .main-update-details {
+    padding: 1.5rem;
+  }
+
+  .main-update-image {
+    height: 280px;
+  }
+
+  .articles-container {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .updates-page {
+    padding-top: 60px; /* ✅ Adjusted top spacing for small headers */
+  }
+
+  .updates-hero {
+    padding: 3rem 1rem;
+  }
+
+  .updates-hero h1 {
+    font-size: 2rem;
+    margin-top: 100px;
+  }
+
+  .updates-hero p {
+    font-size: 1rem;
+    max-width: 90%;
+  }
+
+  .main-update-card {
+    flex-direction: column;
+  }
+
+  .main-update-image img {
+    height: 220px;
+  }
+
+  .main-update-details h2 {
+    font-size: 1.6rem;
+  }
+
+  .main-update-details p {
+    font-size: 0.95rem;
+  }
+
+  .articles-container {
+    grid-template-columns: 1fr;
+    padding: 2rem 1rem;
+  }
+
+  .article-details h3 {
+    font-size: 1.1rem;
+  }
+
+  .article-details p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Small Mobile View */
+@media (max-width: 480px) {
+  .updates-hero {
+    padding: 2.5rem 1rem;
+  }
+
+  .updates-hero h1 {
+    font-size: 1.8rem;
+    margin-top: 100px;
+  }
+
+  .updates-hero p {
+    font-size: 0.9rem;
+  }
+
+  .main-update-details {
+    padding: 1rem;
+  }
+
+  .main-update-details h2 {
+    font-size: 1.4rem;
+  }
+
+  .main-update-details p {
+    font-size: 0.9rem;
+  }
+
+  .articles-container {
+    gap: 1.5rem;
+  }
+}
+
+/* Large Screens (1440px+) */
+@media (min-width: 1440px) {
+  .updates-hero {
+    padding: 6rem 2rem;
+  }
+
+  .updates-hero h1 {
+    font-size: 3.2rem;
+  }
+
+  .main-update-container {
+    padding: 4rem 10%;
+  }
+
+  .articles-container {
+    padding: 4rem 10%;
+  }
+}

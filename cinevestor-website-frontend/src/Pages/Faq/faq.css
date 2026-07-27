@@ -1,0 +1,73 @@
+/* FAQ Section */
+.faq {
+    background: rgba(15, 12, 41, 0.5);
+    backdrop-filter: blur(10px);
+    position: relative;
+    padding: 150px 0 4rem;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    margin-bottom: 1rem;
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.faq-item:hover {
+    border-color: var(--accent-1);
+}
+
+.faq-question {
+    padding: 1.2rem 1.5rem;
+    background: var(--card-bg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.faq-question h3 {
+    font-size: 1.1rem;
+    color: var(--text-primary);
+    margin-right: 1rem;
+}
+
+.faq-question i {
+    color: var(--accent-1);
+    transition: var(--transition);
+    flex-shrink: 0;
+}
+
+.faq-question:hover {
+    background: var(--card-hover);
+}
+
+.faq-answer {
+    padding: 0 1.5rem;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    background: rgba(22, 28, 36, 0.6);
+}
+
+.faq-answer p {
+    padding: 0 0 1.5rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+.faq-item.active .faq-question i {
+    transform: rotate(180deg);
+}
+
+.faq-item.active .faq-answer {
+    max-height: 300px; /* You might need to adjust this value based on your content */
+}
